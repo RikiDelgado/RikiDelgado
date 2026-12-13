@@ -1,40 +1,87 @@
 
-# Hola, soy Ricardo Delgado 👋
+<div align="center">
 
-## 💻 Software Development | Information Systems
+# Ricardo Delgado
 
-Apasionado por el desarrollo de software, la tecnología
-y el aprendizaje continuo.
+### Software Development | Full Stack | Information Systems
 
-### 🚀 Sobre mí
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Software+Development;Full+Stack+Development;Always+learning%2C+always+building)
 
-- Interés en el desarrollo Full Stack.
-- Desarrollo de aplicaciones y sistemas de gestión.
-- Diseño y gestión de bases de datos.
-- Aprendizaje continuo en ingeniería de software.
-- Interés en arquitectura, seguridad y calidad de software.
-
-### 🛠️ Tecnologías
-
-- JavaScript
-- TypeScript
-- C#
-- Node.js
-- PostgreSQL
-- Git & GitHub
-
-### 📂 Proyectos
-
-Actualmente estoy desarrollando proyectos orientados
-a resolver problemas reales mediante la tecnología.
-
-### 🎯 Objetivos
-
-- Mejorar mis habilidades como desarrollador.
-- Aplicar buenas prácticas de programación.
-- Construir software seguro y mantenible.
-- Participar en proyectos colaborativos.
+</div>
 
 ---
 
+## About Me
+
+I'm passionate about software development, technology,
+and building solutions to real-world problems.
+
+- Full Stack development.
+- Software architecture and engineering.
+- Database design and management.
+- Software quality and security.
+- Continuous learning and collaboration.
+
+---
+
+## Technologies & Tools
+
+### Programming Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### Backend & Databases
+
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+### Deployment
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
+
+---
+
+## Featured Projects
+
+| Project | Description |
+| --- | --- |
+| ECV Management System | Management system under development |
+| Event Management API | Backend development project |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RikiDelgado&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RikiDelgado&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## Professional Goals
+
+- Build secure and maintainable software.
+- Improve software architecture skills.
+- Contribute to collaborative projects.
+- Learn new technologies and best practices.
+
+---
+
+<div align="center">
+
 **Always learning, always building.**
+
+</div>
